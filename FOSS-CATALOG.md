@@ -1378,7 +1378,7 @@ Operating Systems · Web Browsers · Office and Productivity · Notes and Knowle
 - **Repository:** https://github.com/microsoft/vscode (upstream); VSCodium build repos under VSCodium org
 - **Strengths:** Extension ecosystem, debugging UX, frequent updates.
 - **Limitations:** Marketplace/legal differences between VS Code product and VSCodium; some extensions assume proprietary services.
-- **Alternatives:** JetBrains IntelliJ IDEA Community (Java/Kotlin-first), Eclipse, Neovim.
+- **Alternatives:** JetBrains IntelliJ IDEA (open-source build) (Java/Kotlin-first), Eclipse, Neovim.
 - **Tags:** `ide` `lsp` `debugger` `extensions`
 
 ### Neovim
@@ -1410,22 +1410,22 @@ Operating Systems · Web Browsers · Office and Productivity · Notes and Knowle
 - **Repository:** https://github.com/eclipse-platform/eclipse.platform.ui (platform is multi-repo)
 - **Strengths:** Deep Java tooling, mature refactoring integrations (context-dependent), strong vendor support in some industries.
 - **Limitations:** Heavier UX; perceived slowness vs newer editors for some workflows.
-- **Alternatives:** IntelliJ IDEA Community, VS Code with Java extensions.
+- **Alternatives:** IntelliJ IDEA (open-source build), VS Code with Java extensions.
 - **Tags:** `ide` `java` `enterprise`
 
-### IntelliJ IDEA Community Edition
-- **Description:** JetBrains IDE for JVM languages (especially Java/Kotlin) with strong refactoring and navigation features.
-- **Best for:** JVM development where JetBrains’ static analysis and project model fit team habits.
-- **Why it is included:** Widely respected IDE quality; Community edition is Apache-2.0 licensed (verify JetBrains terms for your usage).
-- **Target users:** Java/Kotlin developers, Android developers (context-dependent with other tooling).
+### IntelliJ IDEA (open-source build)
+- **Description:** A desktop IDE for writing, navigating and refactoring Java and Kotlin code.
+- **Best for:** Java and Kotlin developers who want to trace references or rename a method across a project.
+- **Why it is included:** JetBrains ended standalone Community Edition releases with 2025.2. From 2025.3, Community and Ultimate share one IntelliJ IDEA installer. JetBrains also publishes a separate open-source build on GitHub. Choose a release tagged idea/ for this build.
+- **Target users:** Java and Kotlin developers.
 - **Platforms:** Windows, macOS, Linux.
-- **License:** Apache-2.0 (Community edition components per JetBrains notices).
-- **Maturity:** Very high.
-- **Maintenance:** Very active.
-- **Website:** https://www.jetbrains.com/idea/download/
-- **Repository:** Partial mirrors/community; JetBrains uses mixed open/closed development—**Community edition** is the FOSS entry point here.
-- **Strengths:** Refactoring, navigation, framework integrations (JVM).
-- **Limitations:** Ultimate features are proprietary; not all JetBrains tooling is open source.
+- **License:** [Apache-2.0 for the open-source build](https://github.com/JetBrains/intellij-community/blob/master/LICENSE.txt).
+- **Maturity:** Established.
+- **Maintenance:** Active.
+- **Website:** https://github.com/JetBrains/intellij-community/releases
+- **Repository:** https://github.com/JetBrains/intellij-community
+- **Strengths:** Code navigation and refactoring.
+- **Limitations:** Download updates manually from GitHub. This build has no in-app updater. [JetBrains documents the differences between builds](https://support.jetbrains.com/hc/en-us/articles/40249883933586-What-s-the-difference-between-IntelliJ-IDEA-Community-and-open-source-IntelliJ-IDEA).
 - **Alternatives:** Eclipse, VS Code + Java extensions.
 - **Tags:** `ide` `java` `kotlin`
 
