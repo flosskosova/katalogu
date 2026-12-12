@@ -547,7 +547,7 @@ export const tools: Tool[] = [
     maturity: "industry-standard",
     strengths: ["Extension ecosystem", "Debugging UX"],
     limitations: ["Marketplace differences vs VS Code product"],
-    alternatives: ["IntelliJ IDEA Community", "Eclipse"],
+    alternatives: ["IntelliJ IDEA (open-source build)", "Eclipse"],
     officialSite: "https://vscodium.com/",
     sourceRepo: "https://github.com/VSCodium/vscodium",
     tags: ["ide", "lsp", "extensions"],
