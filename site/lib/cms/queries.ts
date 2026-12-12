@@ -107,7 +107,8 @@ async function loadFromCms(
     const toolRes = await payload.find({
       collection: "catalog-tools",
       where: toolWhere,
-      limit: 500,
+      // Every matching CMS row must override its static seed, regardless of rank.
+      pagination: false,
       depth: 2,
       sort: "-editorialWeight",
       overrideAccess: true,
